@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">ExploreX</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_assistant">AI Guide</string>
+    <string name="nav_planner">Planner</string>
+    <string name="nav_saved">Saved</string>
+    <string name="hero_title">Explore the World</string>
+    <string name="hero_subtitle">Temples, sights, food, stays &amp; essentials in one place</string>
+    <string name="search_placeholder">Search city, town, temple or PIN code…</string>
+    <string name="use_current_location">Current Location</string>
+    <string name="ai_firebase_notice">Sample preview — live Gemini AI features require Firebase.</string>
+    <string name="local_storage_notice">Saved locally on this device. Cloud sync requires Firebase.</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_search">Search location</string>
+    <string name="cd_clear">Clear search</string>
+    <string name="cd_current_location">Detect current location</string>
+    <string name="cd_theme_toggle">Toggle dark or light theme</string>
+    <string name="cd_favorite">Toggle favorite</string>
+    <string name="cd_share">Share place</string>
+    <string name="cd_directions">Open directions in Google Maps</string>
+    <string name="cd_zoom_in">Zoom in map</string>
+    <string name="cd_zoom_out">Zoom out map</string>
+    <string name="cd_recenter">Recenter map</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_wishlist_add">Save to wishlist</string>
+</resources>
